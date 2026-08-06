@@ -1,0 +1,19 @@
+import { useHtml } from "nukejs";
+import { useI18n } from "../lib/useI18n";
+import Landing from "../components/Landing";
+
+export default function Home() {
+    const { t } = useI18n();
+
+    useHtml({
+        title: t.site.title,
+        htmlAttrs: { lang: t.meta.lang, dir: t.meta.dir },
+        meta: [
+            { name: "description", content: t.site.description },
+            { property: "og:title", content: t.site.title },
+            { property: "og:description", content: t.site.description },
+        ],
+    });
+
+    return <Landing />;
+}

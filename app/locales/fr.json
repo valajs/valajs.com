@@ -1,0 +1,74 @@
+{
+  "meta": { "lang": "fr", "dir": "ltr" },
+
+  "site": {
+    "title": "valajs — un agent vocal qui vit dans l'onglet",
+    "description": "Un agent conversationnel vocal/texte à faible latence, entièrement dans le navigateur. Whisper, WebLLM et Kokoro TTS tournent chacun dans leur propre Web Worker. Rien n'est envoyé sur un serveur, et vous pouvez l'interrompre en pleine phrase."
+  },
+
+  "nav": {
+    "npm": "npm",
+    "github": "GitHub"
+  },
+
+  "hero": {
+    "eyebrow": "STT · LLM · TTS — trois Web Workers, un seul onglet",
+    "headline": "Parlez-lui. Coupez-le. Il suit le rythme.",
+    "body": "valajs fait tourner Whisper, un petit modèle de langage local et la synthèse vocale Kokoro entièrement dans le navigateur — rien n'est envoyé, rien n'attend. Le micro n'arrête jamais d'écouter, donc couper l'agent en pleine phrase ressemble à une vraie conversation, pas à un serveur vocal.",
+    "primaryCta": "Essayer la démo",
+    "secondaryCta": "npm i valajs"
+  },
+
+  "demo": {
+    "eyebrow": "Parlez-lui",
+    "title": "Une vraie conversation, juste dans cet onglet",
+    "body": "C'est le véritable agent, exécuté dans votre navigateur. Cliquez ci-dessous, autorisez le micro, et il chargera les vrais modèles avant de dire bonjour.",
+    "caption": "En direct — le premier lancement télécharge de vrais modèles STT/LLM/TTS (environ 2 Go) et les met en cache dans votre navigateur. Nécessite un navigateur compatible WebGPU et l'accès au micro. Rien de ce que vous dites ne quitte l'onglet.",
+    "badge": "valajs · en direct",
+    "prompt": "Cliquez ci-dessous pour commencer. Le premier lancement télécharge les modèles — ensuite c'est quasi instantané.",
+    "loadingLabel": "Téléchargement et chargement de STT, LLM et TTS…",
+    "greeting": "Salue l'utilisateur chaleureusement en une phrase courte, puis invite-le à parler ou à écrire ce qu'il souhaite.",
+    "tryCta": "Essayez-moi !",
+    "replayCta": "Recommencer",
+    "inputPlaceholder": "Tapez un message…",
+    "sendCta": "Envoyer",
+    "stageLabel": {
+      "idle": "Inactif",
+      "connecting": "Chargement des modèles",
+      "listening": "Écoute",
+      "transcribing": "Transcription",
+      "thinking": "Réflexion",
+      "speaking": "Parle",
+      "error": "Erreur"
+    }
+  },
+
+  "features": {
+    "items": [
+      {
+        "title": "Rien n'est envoyé",
+        "body": "La reconnaissance vocale, le modèle de langage et la synthèse vocale tournent tous localement dans des Web Workers. Aucun audio ni texte ne quitte le navigateur."
+      },
+      {
+        "title": "Diffusé phrase par phrase",
+        "body": "Les réponses sont découpées en phrases au fur et à mesure de leur génération et prononcées dès qu'une phrase est prête — vous entendez la première pendant que le modèle écrit encore la troisième."
+      },
+      {
+        "title": "Interruptible par conception",
+        "body": "Le micro se rouvre avant même la fin du tour précédent, donc couper l'agent en pleine réponse l'arrête immédiatement, à chaque fois."
+      }
+    ]
+  },
+
+  "install": {
+    "eyebrow": "Commencer",
+    "title": "Une installation, trois workers, zéro serveur",
+    "body": "Fonctionne avec Next.js, Vite et toute configuration webpack 5 dès l'installation — aucun framework requis.",
+    "copy": "Copier la commande d'installation",
+    "copied": "Copié"
+  },
+
+  "footer": {
+    "tagline": "valajs · licence MIT · tourne entièrement dans votre navigateur."
+  }
+}

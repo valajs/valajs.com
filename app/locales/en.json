@@ -1,0 +1,74 @@
+{
+  "meta": { "lang": "en", "dir": "ltr" },
+
+  "site": {
+    "title": "valajs — a voice agent that lives in the tab",
+    "description": "A low-latency, fully in-browser voice/text conversational agent. Whisper, WebLLM, and Kokoro TTS each run in their own Web Worker. Nothing is uploaded, and you can interrupt it mid-sentence."
+  },
+
+  "nav": {
+    "npm": "npm",
+    "github": "GitHub"
+  },
+
+  "hero": {
+    "eyebrow": "STT · LLM · TTS — three Web Workers, one tab",
+    "headline": "Real-time Voice AI. Entirely in Your Browser.",
+    "body": "Talk naturally. Interrupt anytime. ValaJS runs Whisper, a local LLM, and Kokoro TTS completely in your browser—no uploads, no delays, no cloud required.",
+    "primaryCta": "Try the demo",
+    "secondaryCta": "npm i valajs"
+  },
+
+  "demo": {
+    "eyebrow": "Talk to it",
+    "title": "A real conversation, right in this tab",
+    "body": "This is the real agent, running in your browser. Click below, allow microphone access, and it'll load the actual models before saying hello.",
+    "caption": "Live — first run downloads real STT/LLM/TTS models (roughly 2GB) and caches them in your browser. Needs a WebGPU browser and mic permission. Nothing you say leaves the tab.",
+    "badge": "valajs · live",
+    "prompt": "Click below to start. First run downloads the models — after that it's near-instant.",
+    "loadingLabel": "Downloading and loading STT, LLM, and TTS…",
+    "greeting": "Greet the user warmly in one short sentence, then invite them to talk or type whatever's on their mind.",
+    "tryCta": "Try me!",
+    "replayCta": "Start over",
+    "inputPlaceholder": "Type a message…",
+    "sendCta": "Send",
+    "stageLabel": {
+      "idle": "Idle",
+      "connecting": "Loading models",
+      "listening": "Listening",
+      "transcribing": "Transcribing",
+      "thinking": "Thinking",
+      "speaking": "Speaking",
+      "error": "Error"
+    }
+  },
+
+  "features": {
+    "items": [
+      {
+        "title": "Nothing uploaded",
+        "body": "Speech-to-text, the language model, and text-to-speech all run locally in Web Workers. No audio or text ever leaves the browser."
+      },
+      {
+        "title": "Streamed sentence by sentence",
+        "body": "Replies are split into sentences as they generate and spoken the moment each one is ready — you hear the first line while the model is still writing the third."
+      },
+      {
+        "title": "Interruptible by design",
+        "body": "The mic opens again before the previous turn even finishes, so barging in mid-reply stops the agent immediately, every time."
+      }
+    ]
+  },
+
+  "install": {
+    "eyebrow": "Get started",
+    "title": "One install, three workers, zero servers",
+    "body": "Works with Next.js, Vite, and any webpack 5 setup out of the box — no framework required.",
+    "copy": "Copy install command",
+    "copied": "Copied"
+  },
+
+  "footer": {
+    "tagline": "valajs · MIT licensed · runs entirely in your browser."
+  }
+}
